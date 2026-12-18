@@ -39,12 +39,15 @@ after demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 17 38 PM" src="https://github.com/user-attachments/assets/317f7797-feab-4ff6-a21d-906320be2bbc" />
 
 
 # CALCULATION
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 18 07 PM" src="https://github.com/user-attachments/assets/2d7d502c-0429-4b26-ae67-6685ba78da7a" />
 
 
 # MODEL GRAPH
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 18 28 PM" src="https://github.com/user-attachments/assets/d631b8c9-9e57-4246-b460-352c8f8931b7" />
 
 # RESULT
-
+Simulation of DSB-SC AM modulator and demodulator using SCILAB. This experiment demonstrates the generation of a Double Sideband Suppressed Carrier signal and recovery of the original message signal using coherent detection. Includes signal generation, modulation, demodulation and waveform analysis is verified
